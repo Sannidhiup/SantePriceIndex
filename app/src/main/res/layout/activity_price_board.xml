@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:padding="20dp">
+
+    <!-- The ID below must be exactly tvFinalPrice -->
+    <TextView
+        android:id="@+id/tvFinalPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="₹0"
+        android:textColor="#FFEB3B"
+        android:textSize="120sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvFinalPrice"
+        android:layout_centerHorizontal="true"
+        android:text="TODAY'S PRICE PER KG"
+        android:textColor="#FFEB3B"
+        android:textSize="20sp" />
+</RelativeLayout>

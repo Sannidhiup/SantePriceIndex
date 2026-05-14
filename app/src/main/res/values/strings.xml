@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SantePriceIndex</string>
+    <string name="price_format">₹%1$d</string>
+</resources>
